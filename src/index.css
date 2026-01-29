@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Utilities if needed */
+body {
+    @apply bg-royal-cream text-royal-brown;
+}
